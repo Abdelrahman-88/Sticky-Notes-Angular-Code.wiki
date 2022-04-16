@@ -8,4 +8,5 @@ Sticky Notes Code /
 * Bootstrap
 * JWT
 * Google login
+* stripe
 * API (https://sticky-notes-project.herokuapp.com/)
