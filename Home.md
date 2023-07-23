@@ -9,4 +9,4 @@ Sticky Notes Code /
 * JWT
 * Google login
 * stripe
-* API (https://sticky-notes-project.herokuapp.com/)
+* API (https://sticky-notes-back-node-js.vercel.app/)
